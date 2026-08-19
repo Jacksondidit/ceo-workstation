@@ -1,0 +1,24 @@
+{
+  "name": "Jackson·CEO 工作台",
+  "short_name": "CEO工作台",
+  "description": "一人公司 AI 工作台 - 创作引擎 + 运营中枢 + 生活管理",
+  "start_url": "./creation-engine.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D0D0F",
+  "theme_color": "#0D0D0F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
